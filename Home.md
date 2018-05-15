@@ -8,3 +8,4 @@ inspired by [KnpMenu](https://github.com/KnpLabs/KnpMenu/) written in PHP.
 
 * [Getting started](https://github.com/zimmo-be/node-menu/wiki/getting-started)
 * [Matchers and voters](https://github.com/zimmo-be/node-menu/wiki/matchers-and-voters)
+* [Reference](https://github.com/zimmo-be/node-menu/wiki/reference)
